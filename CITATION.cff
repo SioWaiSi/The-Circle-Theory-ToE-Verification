@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this theoretical framework, simulation code, or monograph in your research, please cite it using the metadata below."
+title: "The Circle Theory Dimensional Theoretical System: A Parameter-Free Geometric Holographic Candidate for a Theory of Everything"
+authors:
+  - family-names: "Sio"
+    given-names: "Wai Si"
+    affiliation: "Independent Theoretical Physics Researcher, Macao"
+    email: "billssw@yahoo.com.hk"
+type: software
+version: "1.0.0"
+date-released: 2026-12-27
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25202522"
+    description: "Zenodo Open Science Permanent Archive"
+repository-code: "https://github.com/SioWaiSi/The-Circle-Theory-ToE-Verification"
+license: MIT
+keywords:
+  - "Theory of Everything"
+  - "Quantum Gravity"
+  - "Holographic Principle"
+  - "Effective Field Theory"
+  - "Cosmological Dynamics"
+  - "Dark Matter"
+  - "Parameter-Free Physics"
+preferred-citation:
+  type: book
+  title: "The Circle Theory Dimensional Theoretical System (Candidate Monograph for a Theory of Everything)"
+  authors:
+    - family-names: "Sio"
+      given-names: "Wai Si"
+  year: 2026
+  publisher:
+    name: "Amazon Kindle Direct Publishing (KDP)"
+  isbn: "9798157289638"
+  identifiers:
+    - type: doi
+      value: "10.5281/zenodo.25202522"
